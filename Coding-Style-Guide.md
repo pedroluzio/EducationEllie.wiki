@@ -5,7 +5,7 @@ The objects of the forms, the name must follow the following format:
 
 `object_prefix Name`
 
-**Note:** To split the prefix and the name must be used a capital letter
+> **Note:** To split the prefix and the name must be used a capital letter
 
 Example:
 
@@ -36,11 +36,7 @@ Example:
 
 ```c#
 int firstNumber;
-```
-```c#
 string lastName;
-```
-```c#
 bool state;
 ```
 
@@ -52,3 +48,6 @@ Example:
 ```c#
 int signal; //1-Plus 2-Less 3-Multiplication
 ```
+
+***
+2016-06-22
